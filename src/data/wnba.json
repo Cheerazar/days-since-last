@@ -2,7 +2,7 @@
   "league": "WNBA",
   "slug": "wnba",
   "finalsName": "the WNBA Finals",
-  "updated": "2026-06-10",
+  "updated": "2026-12-02",
   "watch": [
     {
       "kind": "champion",
@@ -95,12 +95,15 @@
       "accent": "#AD96DC",
       "secondary": "#B9975B",
       "accentLight": "#010101",
-      "titleYears": [],
-      "lastTitle": null,
-      "firstGame": "2025-05-16",
-      "firstGameAs": null,
-      "firstGameNote": "Sold out Chase Center for their 2025 debut, then watched Kelsey Plum hang 37 on them for the Sparks.",
-      "finalsLosses": []
+      "titleYears": [
+        2026
+      ],
+      "lastTitle": {
+        "date": "2026-10-31",
+        "opponent": "Atlanta Dream",
+        "series": "4–3",
+        "asName": null
+      }
     },
     {
       "slug": "indiana-fever",
