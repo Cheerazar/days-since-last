@@ -73,7 +73,7 @@ Once per league per year — the agent above does this for you, or by hand:
 Championship nights by league: NFL early February, Premier League April/May
 (whenever the title is mathematically clinched — not necessarily a match the
 champion played; use the `clinch` field), NHL mid-June, NBA mid-June, WNBA
-mid-October, MLB late October/early November, NWSL late November, MLS early
+mid-October to early November, MLB late October/early November, NWSL late November, MLS early
 December.
 
 ### Promotion/relegation leagues: the annual roster swap
