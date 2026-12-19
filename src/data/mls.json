@@ -2,7 +2,9 @@
   "league": "MLS",
   "slug": "mls",
   "finalsName": "MLS Cup",
-  "updated": "2026-06-10",
+  "updated": "2026-12-19",
+  "banner": "Vancouver Whitecaps FC win their first-ever MLS Cup, defeating the New England Revolution 1–0 on December 18, 2026.",
+  "bannerUntil": "2026-12-26",
   "watch": [
     {
       "kind": "champion",
@@ -316,7 +318,8 @@
         2005,
         2006,
         2007,
-        2014
+        2014,
+        2026
       ],
       "asterisk": {
         "label": "Supporters' Shield",
@@ -552,14 +555,15 @@
       "accent": "#9DC2EA",
       "secondary": "#00245E",
       "accentLight": "#00245E",
-      "titleYears": [],
-      "lastTitle": null,
-      "firstGame": "2011-03-19",
-      "firstGameAs": null,
-      "firstGameNote": "Won the first all-Canadian MLS match 4–2 over Toronto, then went winless in their next 11; in 2025 they finally reached the final and ran into Messi.",
-      "finalsLosses": [
-        2025
-      ]
+      "titleYears": [
+        2026
+      ],
+      "lastTitle": {
+        "date": "2026-12-18",
+        "opponent": "New England Revolution",
+        "series": "1–0",
+        "asName": null
+      }
     }
   ]
 }
