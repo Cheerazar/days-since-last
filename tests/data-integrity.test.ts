@@ -108,7 +108,7 @@ describe('reigning champions', () => {
       nba: 'new-york-knicks',
       mlb: 'milwaukee-brewers',
       nhl: 'carolina-hurricanes',
-      mls: 'inter-miami-cf',
+      mls: 'vancouver-whitecaps-fc',
       wnba: 'golden-state-valkyries',
       nwsl: 'kansas-city-current',
       pwhl: 'montreal-victoire',
